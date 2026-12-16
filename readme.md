@@ -1,16 +1,31 @@
-# ✅ frontoffice
+# Projet
 
-- `npm create vite@latest frontoffice`
-- vider les fichiers inutiles
+## Pitch/Contexte
 
-[# backoffice]
+## Core features (fonctionnalités principales)
 
-# ✅ api
+# Code
 
-- `git clone git@github.com:LoicBrassart/dwwm-ts-backend-express-template.git api`
-- supprimer `api/.git`
-- remplacer la route mock par un accès à la bdd
-- remplir le fichier `.env`
-- mettre en place la bdd
+## ✅ Initialiser frontend
 
-# database
+## ✅ Initialiser backend
+
+## ✅ Initialiser bdd + backup/restore
+
+# Artefacts
+
+## ✅ Repo GHub
+
+## ✅ PBacklog
+
+## SBacklog
+
+## Design
+
+### ✅ Wireframes (excalidraw)
+
+### Maquette Figma
+
+### ✅ Merise (MCD/MLD/MPD)
+
+partie n°3
