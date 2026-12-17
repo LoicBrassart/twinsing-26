@@ -1,0 +1,57 @@
+@import "./palette.css";
+
+:root {
+  /* ===== COLORS ===== */
+  /* default: suit le système */
+  color-scheme: light dark;
+  --color-primary: var(--palette-violet-500);
+  --color-background: light-dark(
+    var(--palette-pink-50),
+    var(--palette-plum-900)
+  );
+  --color-text: light-dark(var(--palette-plum-900), var(--palette-pink-50));
+
+  /* choix explicite */
+  &[data-color="light"] {
+    color-scheme: light;
+  }
+  &[data-color="dark"] {
+    color-scheme: dark;
+  }
+
+  /* ===== FONTS ===== */
+  /* default: esthétique */
+  --font-display: var(--palette-font-syne);
+  --font-body: var(--palette-font-dm-sans);
+
+  /* choix explicite */
+  &[data-font="dyslexic"] {
+    --font-display: var(--palette-font-dyslexic);
+    --font-body: var(--palette-font-dyslexic);
+  }
+
+  /* ===== FONT-SIZES ===== */
+  /* default: esthétique */
+  --font-size-display: var(--palette-size-900);
+  --font-size-title: var(--palette-size-700);
+  --font-size-body: var(--palette-size-400);
+  --font-size-small: var(--palette-size-300);
+
+  /* choix explicite : tous les rem suivent */
+  &[data-text-size="large"] {
+    font-size: 125%;
+  }
+
+  /* ===== SPACES ===== */
+  /* default: esthétique */
+  --line-height-body: 1.5;
+  --letter-spacing-body: normal;
+  --word-spacing-body: normal;
+
+  /* choix explicite */
+  &[data-text-spacing="large"] {
+    --line-height-body: 1.8;
+    --letter-spacing-body: 0.12em;
+    --word-spacing-body: 0.16em;
+  }
+}
