@@ -1,6 +1,7 @@
 import { Link, Route, Routes } from "react-router";
-import HomePage from "./pages/HomePage";
+import BlogPage from "./pages/BlogPage";
 import ArticlePage from "./pages/ArticlePage";
+import HomePage from "./pages/HomePage";
 
 function App() {
   return (
@@ -11,12 +12,16 @@ function App() {
             <li>
               <Link to="/">Home</Link>
             </li>
+            <li>
+              <Link to="/blog">Blog</Link>
+            </li>
           </ul>
         </nav>
       </header>
       <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:rawId" element={<ArticlePage />} />
         </Routes>
       </main>

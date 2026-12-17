@@ -1,0 +1,28 @@
+:root {
+  /* ===== COLORS ===== */
+  /* Moodboard */
+  --palette-plum-900: #180d20; /* Nuit prune */
+  --palette-violet-500: #8b46ff; /* Violet électrique */
+  --palette-pink-500: #ff4e9b; /* Rose néon */
+  --palette-orange-500: #ff8b3d; /* Orange incandescent */
+  --palette-pink-50: #f9edf5; /* Rose fumée */
+
+  /* Neutres */
+  --palette-white: #ffffff;
+  --palette-black: #000000;
+
+  /* ===== FONTS ===== */
+  --palette-font-syne: "Syne Variable", system-ui, sans-serif;
+  --palette-font-dm-sans: "DM Sans Variable", system-ui, sans-serif;
+  --palette-font-dyslexic: "OpenDyslexic", system-ui, sans-serif;
+
+  /* ===== FONT-SIZES ===== */
+  --palette-size-200: 0.75rem;
+  --palette-size-300: 0.875rem;
+  --palette-size-400: 1rem;
+  --palette-size-500: 1.25rem;
+  --palette-size-600: 1.5rem;
+  --palette-size-700: 2rem;
+  --palette-size-800: 3rem;
+  --palette-size-900: 4rem;
+}
