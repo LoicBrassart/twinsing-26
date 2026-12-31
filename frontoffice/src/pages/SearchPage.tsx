@@ -1,9 +1,12 @@
-import { useState, type SubmitEvent } from "react";
+import { type SubmitEvent } from "react";
 import { Link } from "react-router";
+import { useAppStore } from "../lib/globalState";
+import type { Song } from "../lib/globalState/songSlice";
 
 export default function SearchPage() {
-  const [song, setSong] = useState<Record<string, any> | null>(null);
-
+  const setSong = useAppStore((state) => state.setSong);
+  // const { song } = useAppStore(); // ❌: même si on n'utilise que song, le compo rerender à chaque changement d'une valeur dans le store
+  const song = useAppStore((state) => state.song);
   const hSearch = async (evt: SubmitEvent) => {
     evt.preventDefault();
     const formData = new FormData(evt.target);
@@ -12,7 +15,7 @@ export default function SearchPage() {
     const rawData = await fetch(
       `http://localhost:5193/songs/search?title=${data.song}&artist=${data.artist}`,
     );
-    const cleanData = await rawData.json();
+    const cleanData = (await rawData.json()) as Song;
     setSong(cleanData);
   };
 
